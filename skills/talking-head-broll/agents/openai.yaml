@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播 B-roll 选片"
+  short_description: "根据逐字稿检索真实视频，筛选镜头、对齐口播并生成可预览的选片台"
+  default_prompt: "使用 $talking-head-broll，为这份逐字稿寻找合适的真实视频素材，并生成可以预览、换片和导出的选片台。"

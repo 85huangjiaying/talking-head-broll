@@ -1,0 +1,8 @@
+talking-head-broll
+==================
+
+来源：~/.codex/skills/talking-head-broll
+打包时间：2026-11-20
+用途：口播逐字稿 → 视觉节拍 → 真实 B-roll 检索 → 抽帧审看 → 评审看板 + 剪辑清单。
+内容：SKILL.md、scripts/、assets/、references/、tests/、agents/openai.yaml。
+安装：解压后把 talking-head-broll 文件夹放到 ~/.codex/skills/ 下。
