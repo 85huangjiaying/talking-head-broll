@@ -128,6 +128,6 @@ python3 scripts/broll.py download outputs/selected-broll/project.json --selectio
 
 ## License
 
-- **本 skill 未附带 LICENSE 文件**：包里没有 LICENSE 或其他许可声明文件，使用前请自行确认授权。
+- **MIT License**：见仓库根目录的 `LICENSE`（Copyright (c) 2026 黄佳莹）。原始 skill 包里没有附带 LICENSE 文件，现按 MIT 发布。
 - **素材授权按单条计**：每个候选的授权以其单条授权 URL 为准（如 Mixkit Video Free、CC0、CC BY 4.0 等），分类页“全部免费”的说法不能代替单条授权；须署名的要附署名文本；授权须在 30 天内复核过（见“验收标准”）。
 - `references/free-video-sources.md` 与 `references/additional-video-sources.md` 中的来源核查日期为 2026-10-04，来源的许可条款可能已变化，使用前请以来源页面当前条款为准。

@@ -23,6 +23,6 @@ npx skills add 85huangjiaying/talking-head-broll
 - **Mixkit 自动搜索已失效**（2026-12-06 实测：返回 0 条且无警告）；Mixkit 详情页 `hydrate` 仍可用，Free Nature Stock 自动搜索可用。
 - 44 个来源里只有 3 个能自动搜，其余 40 个靠人工跨站发现 + 手工记录导入。
 - Pexels 需 `PEXELS_API_KEY`；Dareful 只有 HLS，无 MP4 下载。
-- 本 skill 未附带 LICENSE 文件；素材授权按单条计，须在 30 天内复核。
+- 仓库按 MIT License 发布（见根目录 `LICENSE`）；素材授权按单条计，须在 30 天内复核。
 
 详情见 skill 自述的“已知限制”与“License”两节。
